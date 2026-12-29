@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Gayatri Swami — AI and Data Science, MIT-WPU Pune">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#fcf9f4" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c85a3f"/>
+      <stop offset="55%" stop-color="#f2b438"/>
+      <stop offset="100%" stop-color="#fcf9f4" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="280" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base forest canvas -->
+    <rect width="960" height="280" fill="#1f3329"/>
+    <rect width="960" height="280" fill="url(#grid)"/>
+
+    <!-- Decorative echo / editorial circles -->
+    <circle cx="845" cy="145" r="155" fill="#2a4638" fill-opacity="0.55"/>
+    <circle cx="845" cy="145" r="112" fill="none" stroke="#f2b438" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle cx="845" cy="145" r="68" fill="none" stroke="#c85a3f" stroke-opacity="0.32" stroke-width="1.5"/>
+
+    <!-- Subtle background watermark typography -->
+    <text x="530" y="215" font-family="Impact, 'Arial Black', 'Segoe UI', sans-serif" font-size="112" font-weight="900" fill="none" stroke="#fcf9f4" stroke-opacity="0.055" stroke-width="1.5" letter-spacing="4">AI &amp; DS</text>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="960" height="4" fill="url(#accentBar)"/>
+
+    <!-- Top meta bar -->
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#fcf9f4" fill-opacity="0.72">
+      <circle cx="52" cy="40" r="3.5" fill="#f2b438"/>
+      <text x="65" y="44">MIT-WPU, PUNE  ·  B.TECH AI &amp; DATA SCIENCE</text>
+      <text x="908" y="44" text-anchor="end">PUNE, IN  ·  DEC 2026</text>
+    </g>
+    <line x1="48" y1="60" x2="912" y2="60" stroke="#fcf9f4" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Main editorial title -->
+    <text x="48" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#fcf9f4" letter-spacing="-1">
+      Gayatri <tspan fill="#f2b438">Swami</tspan>
+    </text>
+
+    <!-- Sparkles -->
+    <text x="466" y="100" font-family="Georgia, serif" font-size="22" fill="#c85a3f">✦</text>
+    <text x="875" y="96" font-family="Georgia, serif" font-size="18" fill="#f2b438">✦</text>
+    <text x="772" y="218" font-family="Georgia, serif" font-size="14" fill="#fcf9f4" fill-opacity="0.55">✦</text>
+
+    <!-- Tagline -->
+    <text x="48" y="166" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" fill="#f4efe6" fill-opacity="0.9">
+      Builder · Researcher · Turning messy real-world problems into shipped AI systems
+    </text>
+    <text x="48" y="191" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" fill="#f4efe6" fill-opacity="0.68">
+      Computer Vision  ·  Satellite / Geospatial ML  ·  Voice-First Multilingual AI  ·  Full-Stack &amp; Mobile
+    </text>
+
+    <!-- Editorial pill badges -->
+    <g transform="translate(48, 214)">
+      <!-- Pill 1: Springer Paper -->
+      <rect x="0" y="0" width="234" height="32" rx="16" fill="#c85a3f"/>
+      <text x="117" y="20" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#fcf9f4">CVR 2026 · SPRINGER PAPER</text>
+
+      <!-- Pill 2: SIH -->
+      <rect x="246" y="0" width="206" height="32" rx="16" fill="#f2b438"/>
+      <text x="349" y="20" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#171916">SIH COLLEGE WINNER</text>
+
+      <!-- Pill 3: Internships -->
+      <rect x="464" y="0" width="272" height="32" rx="16" fill="none" stroke="#fcf9f4" stroke-opacity="0.4" stroke-width="1.2"/>
+      <circle cx="484" cy="16" r="4" fill="#6ee7b7"/>
+      <text x="498" y="20" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#fcf9f4">OPEN FOR INTERNSHIPS · 2027</text>
+    </g>
+
+    <!-- Minimal retro folder icon on right -->
+    <g transform="translate(792, 108)">
+      <path d="M 6 18 L 6 6 Q 6 0 12 0 L 42 0 Q 48 0 51 6 L 54 12 L 96 12 Q 104 12 104 20 L 104 68 Q 104 76 96 76 L 14 76 Q 6 76 6 68 Z" fill="#f2b438" fill-opacity="0.92"/>
+      <rect x="6" y="22" width="98" height="54" rx="8" fill="#fcf9f4"/>
+      <text x="55" y="45" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#1f3329" letter-spacing="0.8">SELECTED</text>
+      <text x="55" y="60" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#c85a3f" letter-spacing="0.8">WORK 2026</text>
+    </g>
+
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="17.25" ry="17.25" fill="none" stroke="#fcf9f4" stroke-opacity="0.14" stroke-width="1.5"/>
+  </g>
+</svg>
